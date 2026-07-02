@@ -1,0 +1,5 @@
+.env
+output/
+.ipynb_checkpoints/
+config/token.json
+config/credentials.json
